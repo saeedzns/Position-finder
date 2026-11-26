@@ -42,11 +42,11 @@ for col in "BCD": s.column_dimensions[col].width=12
 for a in ("A2","A3","A4"): s[a].alignment=Alignment(wrap_text=False)
 for name in order: sheet(wb,name,[r for r in R if r["country"]==name])
 ws=wb.create_sheet("Cold outreach")
-H2=["Type","Name","Organisation","Country","Email","Email verified?","Why this contact","What to ask","Email draft","Link"]
+H2=["Type","Name","Organisation","Country","Email","Email verified?","Why this contact","What to ask","Gmail draft","Link"]
 ws.append(H2)
 for c in ws[1]: c.fill=hf; c.font=hfont
 for o in OUT:
-    ws.append([o["kind"],o["name"],o["org"],o["country"],o["email"] or "-",o["verified"],o["why"],o["ask"],o.get("draft","Text ready (Drive doc)"),"Open" if o.get("url") else ""])
+    ws.append([o["kind"],o["name"],o["org"],o["country"],o["email"] or "-",o["verified"],o["why"],o["ask"],o.get("draft","Gmail draft created"),"Open" if o.get("url") else ""])
     if o.get("url"):
         c=ws.cell(ws.max_row,10); c.hyperlink=o["url"]; c.font=Font(color="0563C1",underline="single")
     for j in range(1,len(H2)+1): ws.cell(ws.max_row,j).alignment=Alignment(wrap_text=True,vertical="top")
