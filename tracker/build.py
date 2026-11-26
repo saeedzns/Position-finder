@@ -26,7 +26,7 @@ def sheet(wb,title,rows):
     ws.freeze_panes="D2"; ws.auto_filter.ref=f"A1:{get_column_letter(len(HDR))}{ws.max_row}"
     return ws
 wb=Workbook(); s=wb.active; s.title="Summary"
-order=["Netherlands","Poland","Italy","Germany","Belgium","Europe-wide programmes"]
+order=["Netherlands","Poland","Italy","Germany","Belgium","Other Europe","Europe-wide programmes"]
 s["A1"]="Saeed Zohoorian - Position Tracker"; s["A1"].font=Font(bold=True,size=15,color="1F3A5F")
 s["A2"]=f"Last updated: {TODAY}. Country priority: Netherlands > Poland > Italy > others. Type priority: entry-level > internship > 1-2 yr research programme > funded PhD."
 s["A3"]="Priority: A = apply first (strong fit), B = worth applying / verify details, C = low fit or likely closed. Status 'CV READY' = a tailored CV is already in Drive > Saeed_Job_Search > Applications."
