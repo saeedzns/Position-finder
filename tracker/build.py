@@ -2,8 +2,12 @@ import sys, json, os
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
-from data import R, OUT, TODAY
+import datetime
 OUTFILE = sys.argv[1] if len(sys.argv)>1 else "Saeed_Position_Tracker.xlsx"
+DATAFILE = sys.argv[2] if len(sys.argv)>2 else os.path.join(os.path.dirname(os.path.abspath(__file__)),"tracker_data.json")
+_d = json.load(open(DATAFILE, encoding="utf-8"))
+R, OUT = _d["rows"], _d["outreach"]
+TODAY = datetime.date.today().isoformat()
 HDR = ["Priority","Type","Organisation","Role / Position","City","Posted","Deadline","Link","Why it fits / notes","Work-permit / eligibility note","Status","First seen","Source"]
 KEYS= ["priority","type","org","role","city","posted","deadline","url","fit","eligibility","status","first_seen","source"]
 W   = [8,22,26,46,20,12,20,14,60,45,18,12,16]
