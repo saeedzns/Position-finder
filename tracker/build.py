@@ -54,14 +54,14 @@ nlr=sheet(wb,"NL Research (PhD-EngD)",[r for r in R if is_nl_research(r)],RORDER
 wb.move_sheet(nlr, offset=-(len(wb.sheetnames)-2))
 for name in order: sheet(wb,name,[r for r in R if r["country"]==name])
 ws=wb.create_sheet("Cold outreach")
-H2=["Type","Name","Organisation","Country","Email","Email verified?","Why this contact","What to ask","Gmail draft","Link"]
+H2=["Type","Name","Organisation","Country","Email","Email verified?","Why this contact","What to ask","Gmail draft","Link","Stored on","Subject","Email text (stored before drafting)"]
 ws.append(H2)
 for c in ws[1]: c.fill=hf; c.font=hfont
 for o in OUT:
-    ws.append([o["kind"],o["name"],o["org"],o["country"],o["email"] or "-",o["verified"],o["why"],o["ask"],o.get("draft","Gmail draft created"),"Open" if o.get("url") else ""])
+    ws.append([o["kind"],o["name"],o["org"],o["country"],o["email"] or "-",o["verified"],o["why"],o["ask"],o.get("draft","PENDING - not drafted yet"),"Open" if o.get("url") else "",o.get("date_stored",""),o.get("subject",""),o.get("body","")])
     if o.get("url"):
         c=ws.cell(ws.max_row,10); c.hyperlink=o["url"]; c.font=Font(color="0563C1",underline="single")
     for j in range(1,len(H2)+1): ws.cell(ws.max_row,j).alignment=Alignment(wrap_text=True,vertical="top")
-for j,w in enumerate([10,26,32,12,34,34,55,26,16,10],1): ws.column_dimensions[get_column_letter(j)].width=w
+for j,w in enumerate([10,26,32,12,34,34,55,26,22,10,12,45,90],1): ws.column_dimensions[get_column_letter(j)].width=w
 ws.freeze_panes="C2"
 wb.save(OUTFILE); print("saved",OUTFILE,len(R),"rows")

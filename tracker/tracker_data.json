@@ -3466,7 +3466,12 @@
    "email": "h.r.doughty@liacs.leidenuniv.nl",
    "verified": "Yes - university staff page",
    "why": "Fine-grained video understanding; PhD with Dima Damen (EPIC-Kitchens). Closest match to Ego4D-LiteSTA.",
-   "ask": "PhD / research assistant"
+   "ask": "PhD / research assistant",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Doughty,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour work on fine-grained and detailed video understanding is very close to what I enjoyed most in my thesis: telling apart visually similar objects and actions in egocentric footage, which was one of the main failure modes in my error analysis.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student or a research assistant / junior researcher, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "h.r.doughty@liacs.leidenuniv.nl",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3476,7 +3481,12 @@
    "email": "cgmsnoek@uva.nl",
    "verified": "Yes - personal contact page (obfuscated)",
    "why": "Video and image understanding with deep learning and foundation models; ELLIS fellow lab.",
-   "ask": "PhD / research assistant"
+   "ask": "PhD / research assistant",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Professor Snoek,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour lab's research on understanding video and images with deep learning and foundation models is the direction I want to take my thesis work in, especially how well pretrained backbones transfer to video tasks.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student or a research assistant / junior researcher, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "cgmsnoek@uva.nl",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3486,7 +3496,12 @@
    "email": "r.w.poppe@uu.nl",
    "verified": "Yes - university staff page",
    "why": "Computational analysis of human behaviour; action and interaction recognition from video.",
-   "ask": "PhD / research assistant"
+   "ask": "PhD / research assistant",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Poppe,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour research on the computational analysis of human behaviour and interactions in video relates directly to my thesis, which anticipates how a person will interact with objects before the contact happens.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student or a research assistant / junior researcher, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "r.w.poppe@uu.nl",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3496,7 +3511,12 @@
    "email": "tomasz.trzcinski@pw.edu.pl",
    "verified": "Yes - CV Lab page",
    "why": "Computer vision and efficient ML (conditional computation), which matches your token-pruning efficiency work.",
-   "ask": "PhD / research assistant"
+   "ask": "PhD / research assistant",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Professor Trzciński,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour group's work on efficient machine learning and conditional computation for computer vision connects closely with the efficiency side of my thesis, where I studied the accuracy-latency trade-off of token pruning.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student or a research assistant / junior researcher, and how best to apply.\n\nI currently live in Rome and am open to relocating to Poland for the right position.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "tomasz.trzcinski@pw.edu.pl",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3506,7 +3526,12 @@
    "email": "giovanni.farinella@unict.it",
    "verified": "Yes - department profile",
    "why": "Egocentric vision research; co-author of the egocentric-vision survey; Ego4D community.",
-   "ask": "PhD / assegno di ricerca"
+   "ask": "PhD / assegno di ricerca",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Professor Farinella,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour group's research on egocentric vision is closely tied to the problem my thesis addresses, and IPLab is one of the places I would most like to continue this line of work.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student, a research fellowship (assegno di ricerca) or a research assistant position, and how best to apply.\n\nI live in Rome and hold an Italian residence permit that allows me to work.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "giovanni.farinella@unict.it",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3516,7 +3541,12 @@
    "email": "antonino.furnari@unict.it",
    "verified": "LIKELY - follows the unict pattern; not seen in full on a page. Check his faculty page before sending",
    "why": "Anticipating human actions from egocentric video, which is exactly your thesis topic (short-term anticipation).",
-   "ask": "PhD / assegno di ricerca"
+   "ask": "PhD / assegno di ricerca",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Professor Furnari,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour research on anticipating human actions and interactions from an egocentric perspective is exactly the problem my thesis addresses, and I would very much like to keep working on it in your group.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student, a research fellowship (assegno di ricerca) or a research assistant position, and how best to apply.\n\nI live in Rome and hold an Italian residence permit that allows me to work.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "antonino.furnari@unict.it",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3526,7 +3556,12 @@
    "email": "tatiana.tommasi@polito.it",
    "verified": "Yes - corresponding-author address on the 2024 IJCV paper",
    "why": "Egocentric vision (IJCV 2024 survey) and ELLIS egocentric projects.",
-   "ask": "PhD / assegno di ricerca"
+   "ask": "PhD / assegno di ricerca",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Professor Tommasi,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour work on egocentric vision, including the recent IJCV survey of the field, is closely related to my thesis on short-term anticipation, and I would be very interested in contributing to the research at VANDAL.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student, a research fellowship (assegno di ricerca) or a research assistant position, and how best to apply.\n\nI live in Rome and hold an Italian residence permit that allows me to work.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "tatiana.tommasi@polito.it",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3536,7 +3571,12 @@
    "email": "fabio.galasso@uniroma1.it",
    "verified": "Yes - Sapienza research directory",
    "why": "Perception and forecasting research at your own university, in Rome.",
-   "ask": "Research assistant / assegno / PhD"
+   "ask": "Research assistant / assegno / PhD",
+   "subject": "Prospective PhD / research applicant - egocentric video anticipation (MSc Data Science, Sapienza)",
+   "body": "Dear Professor Galasso,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nAs a Sapienza graduate, I am very interested in the perception research at PINlab, and anticipating what happens next is exactly the problem my thesis addresses.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening in your group for a PhD student, a research fellowship (assegno di ricerca) or a research assistant position, and how best to apply.\n\nI live in Rome and hold an Italian residence permit that allows me to work.\n\nI have attached my CV. I would be grateful for any guidance, even if there is no opening at the moment.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "fabio.galasso@uniroma1.it",
+   "draft": "Gmail draft created 2026-11-26",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Company",
@@ -3547,7 +3587,12 @@
    "verified": "No email found - use the 'Open application' button on the careers page",
    "why": "Computer Vision & Deep Learning engineering (Eindhoven area); accepts open applications.",
    "ask": "junior computer vision / deep learning engineer role",
-   "url": "https://ellips.com/?p=4190"
+   "url": "https://ellips.com/?p=4190",
+   "subject": "Open application - Junior computer vision / deep learning engineer (MSc Data Science, computer vision)",
+   "body": "[Company: Ellips - no public email. Replace the recipient, or paste this into their application form / careers page: https://ellips.com/?p=4190 . Delete this line before sending.]\n\nDear Ellips recruiting team,\n\nI would like to ask whether you have, or expect to have, an opening for a junior computer vision / deep learning engineer role.\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV and would be happy to talk about how I could contribute to your team.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "(your own address as placeholder)",
+   "draft": "Gmail draft created 2026-11-26 (addressed to you; replace recipient)",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Company",
@@ -3558,7 +3603,12 @@
    "verified": "No email found - apply or message via Teamtailor/LinkedIn",
    "why": "AI software house hiring ML/computer vision engineers in Warsaw/Wrocław.",
    "ask": "junior machine learning or computer vision engineer role, or an internship",
-   "url": "https://tooploox.teamtailor.com/jobs/6115161-machine-learning-engineer-computer-vision"
+   "url": "https://tooploox.teamtailor.com/jobs/6115161-machine-learning-engineer-computer-vision",
+   "subject": "Open application - Junior machine learning or computer vision engineer role / internship (MSc Data Science, computer vision)",
+   "body": "[Company: Tooploox - no public email. Replace the recipient, or paste this into their application form / careers page: https://tooploox.teamtailor.com/jobs/6115161-machine-learning-engineer-computer-vision . Delete this line before sending.]\n\nDear Tooploox recruiting team,\n\nI would like to ask whether you have, or expect to have, an opening for a junior machine learning or computer vision engineer role, or an internship.\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI currently live in Rome and am open to relocating to Poland for the right position.\n\nI have attached my CV and would be happy to talk about how I could contribute to your team.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "(your own address as placeholder)",
+   "draft": "Gmail draft created 2026-11-26 (addressed to you; replace recipient)",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Company",
@@ -3569,7 +3619,12 @@
    "verified": "No email found - use careers page or LinkedIn",
    "why": "Rome-based AI research labs (Cognitive & AI, computer vision).",
    "ask": "junior data scientist or computer vision engineer role",
-   "url": "https://www.almawave.com/"
+   "url": "https://www.almawave.com/",
+   "subject": "Open application - Junior data scientist or computer vision engineer (MSc Data Science, computer vision)",
+   "body": "[Company: Almawave (Labs) - no public email. Replace the recipient, or paste this into their application form / careers page: https://www.almawave.com/ . Delete this line before sending.]\n\nDear Almawave (Labs) recruiting team,\n\nI would like to ask whether you have, or expect to have, an opening for a junior data scientist or computer vision engineer role.\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI live in Rome and hold an Italian residence permit that allows me to work.\n\nI have attached my CV and would be happy to talk about how I could contribute to your team.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "(your own address as placeholder)",
+   "draft": "Gmail draft created 2026-11-26 (addressed to you; replace recipient)",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Company",
@@ -3580,7 +3635,12 @@
    "verified": "No email found - careers page",
    "why": "Hiring Computer Vision Engineers (Enschede).",
    "ask": "junior computer vision engineer role",
-   "url": "https://careers.xsens.com/o/computer-vision-engineer"
+   "url": "https://careers.xsens.com/o/computer-vision-engineer",
+   "subject": "Open application - Junior computer vision engineer (MSc Data Science, computer vision)",
+   "body": "[Company: Xsens - no public email. Replace the recipient, or paste this into their application form / careers page: https://careers.xsens.com/o/computer-vision-engineer . Delete this line before sending.]\n\nDear Xsens recruiting team,\n\nI would like to ask whether you have, or expect to have, an opening for a junior computer vision engineer role.\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV and would be happy to talk about how I could contribute to your team.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "(your own address as placeholder)",
+   "draft": "Gmail draft created 2026-11-26 (addressed to you; replace recipient)",
+   "date_stored": "2026-11-26"
   },
   {
    "kind": "Professor",
@@ -3591,7 +3651,11 @@
    "verified": "Yes - her contact page",
    "why": "PI of the UvA PhD on NeuroAI for video perception (BrainShorts, NWO Vidi).",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "Prospective PhD applicant - NeuroAI for video perception (MSc Data Science, egocentric video)",
+   "body": "Dear Dr Groen,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI saw the PhD position in NeuroAI for video perception (BrainShorts). Using deep video models to study how dynamic scenes are processed is very close to what I explored in my thesis, where I compared image-pretrained and video-pretrained backbones on egocentric video.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI would be grateful to know whether this position is still open and whether my profile could be a fit, or whether you expect other PhD or research assistant openings in your group.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "i.i.a.groen@uva.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "Professor",
@@ -3602,7 +3666,11 @@
    "verified": "Yes - his homepage (read his student instructions first)",
    "why": "Human interaction and 3D vision at UvA; listed PhD on reconstructing interacting people. His homepage has instructions for students: read them before sending.",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "Prospective PhD applicant - human-object interaction in video (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Tzionas,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour research on how people move and interact with the physical world and with each other is very close to my thesis, which anticipates which object a person will interact with, and when, from egocentric video.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening for a PhD student or a research assistant in your group (for example on the spatiotemporal reconstruction of interacting people), and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "d.tzionas@uva.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "Professor",
@@ -3613,7 +3681,11 @@
    "verified": "Yes - corresponding-author address (IJCV)",
    "why": "Hyperbolic deep learning for computer vision (UvA VIS Lab); posted CV PhDs before.",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "Prospective PhD / research applicant - computer vision (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Mettes,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nYour work on hyperbolic deep learning for computer vision interests me a lot. In my thesis, confusions between visually similar objects and long-tail classes were among the main failure modes, which is the kind of structure hierarchical representations aim to capture.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether you have, or expect to have, an opening for a PhD student or a research assistant in your group, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "p.s.m.mettes@uva.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "Researcher (institute)",
@@ -3624,7 +3696,11 @@
    "verified": "Yes - named on UvA vacancy and TU Delft slides",
    "why": "TNO deep vision researcher; co-supervisor on UvA foundation-model PhDs (with Snoek).",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "Junior researcher / PhD interest - applied computer vision (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Burghouts,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI came across your work in deep learning and computer vision at TNO's Intelligent Imaging group and your co-supervision of the UvA projects on perceptual and embodied foundation models. Applied vision research of this kind is exactly where I would like to continue after my thesis.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether TNO's Intelligent Imaging group, or the joint projects with the UvA, have or expect openings for a junior researcher, research engineer or PhD candidate, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "gertjan.burghouts@tno.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "Professor",
@@ -3635,7 +3711,11 @@
    "verified": "Yes - named on a TU Delft CV Lab vacancy",
    "why": "Named contact on a recent TU Delft Computer Vision Lab vacancy.",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "Prospective PhD / research applicant - computer vision (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Tomen,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI am very interested in the research of the TU Delft Computer Vision Lab on visual recognition and video, and I saw you named as a contact for the lab's recent openings.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI am writing to ask whether the lab has, or expects to have, an opening for a PhD student or a research assistant, and who would be the right person to contact.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "n.tomen@tudelft.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "EngD programme",
@@ -3646,7 +3726,11 @@
    "verified": "Yes - JADS EngD programme page",
    "why": "Programme office of the JADS/TU/e EngD Data Science (2-year paid programme).",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "EngD Data Science - next intake and eligibility (MSc Data Science, Sapienza)",
+   "body": "Dear EngD Data Science team,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI am very interested in the two-year EngD Data Science programme at JADS and TU/e, because it combines applied research with real industry projects, which suits my profile.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI understand the current application round has closed. Could you let me know when the next intake opens, what the deadlines are for international applicants, and whether there are any project-based EngD vacancies I could apply to in the meantime?\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "DPdatascience@tue.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "EngD programme",
@@ -3657,7 +3741,11 @@
    "verified": "Yes - UT Graduate School page",
    "why": "UT EngD office (Twente Graduate School); general route to all UT EngD vacancies.",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "EngD programmes in AI / data science - application enquiry (MSc Data Science, Sapienza)",
+   "body": "Dear EngD office,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI am interested in the University of Twente's EngD programmes, in particular projects in AI, computer vision, data science or robotics.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nCould you tell me how international MSc graduates can apply, whether there are current or upcoming EngD vacancies in these areas, and who the right programme contact would be?\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "engd@utwente.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "EngD programme",
@@ -3668,7 +3756,11 @@
    "verified": "Older UT document (2023 or before); may be out of date",
    "why": "EngD Robotics programme director (from a 2023-or-older UT document; may be out of date).",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "EngD Robotics - perception / computer vision projects (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Vaneker,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI am interested in the EngD Robotics programme, especially projects involving robot perception, where my experience with object detection and anticipating human-object interaction could be useful.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nCould you tell me whether there are current or upcoming EngD Robotics projects in perception or vision, and how best to apply?\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "t.h.j.vaneker@utwente.nl",
+   "date_stored": "2026-11-29"
   },
   {
    "kind": "EngD programme",
@@ -3679,7 +3771,11 @@
    "verified": "Older UT document; may be out of date",
    "why": "EngD Business & IT programme director (from an older UT document; may be out of date).",
    "ask": "PhD / research / EngD",
-   "draft": "Gmail draft created 2026-11-29"
+   "draft": "Gmail draft created 2026-11-29",
+   "subject": "EngD Business & IT - data science / AI projects (MSc Data Science, Sapienza)",
+   "body": "Dear Dr Ferreira Pires,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at github.com/saeedzns/Ego4d-LiteSTA.\n\nI am interested in the EngD Business & IT programme, as it fits both my year as a Data Analyst building reporting and BI solutions and my MSc work in machine learning.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nCould you tell me whether there are current or upcoming EngD Business & IT projects involving data science or AI, and how best to apply?\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nKind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io",
+   "draft_to": "l.ferreirapires@utwente.nl",
+   "date_stored": "2026-11-29"
   }
  ]
 }

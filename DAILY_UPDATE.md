@@ -40,6 +40,16 @@ Put Netherlands research finds first in the summary, with their deadlines.
    Also compare against the latest `Saeed_Job_Search/State/JOB_SEARCH_TRACKER_*.md`. Set status `CLOSED?` on rows whose deadline has passed.
 4. `python3 tracker/build.py tracker/Saeed_Position_Tracker.xlsx tracker/tracker_data.json`.
 5. Upload the new `tracker_data.json` and `Saeed_Position_Tracker.xlsx` to the Drive folder, then trash the previous copies.
-6. New professors or companies with a **verified** public email: add to `outreach`, then create a Gmail draft (never send)
-   with the CV PDF attached. If Gmail drafting fails, write the text to a dated `Cold_Email_Drafts_YYYY-MM-DD` file in the Drive folder.
+6. Cold emails: ALWAYS store first, then draft (owner rule, 2026-11-29).
+   a. For each new professor, researcher, EngD/programme contact or company with a **verified** public email (skip anyone already
+      in `outreach`, matched by email), write the full email (same style as `tracker/emails.py`: thesis paragraph, a specific
+      and true reason for this contact, background, the ask, eligibility line for the country, CV attached).
+   b. Add it to `outreach` in `tracker/tracker_data.json` with `subject`, `body`, `draft_to`, `date_stored` = today and
+      `draft` = `PENDING - not drafted yet`. Rebuild the Excel file and upload `tracker_data.json` + the Excel to Drive (step 5)
+      BEFORE creating any Gmail draft. The Cold outreach sheet shows the stored subject and email text.
+   c. Only after that upload succeeded, create each Gmail draft (never send) using exactly the stored `subject` and `body`, with
+      the CV PDF attached. A company without a public email gets a draft addressed to the owner with the bracketed note
+      at the top (as in existing rows).
+   d. Set `draft` to `Gmail draft created YYYY-MM-DD` (or `DRAFT FAILED: <reason>`), rebuild and upload again, then trash the
+      previous Drive copies.
 7. Never apply, never send email, never change MASTER_CV.md. End with a summary: new rows per country, top 3 with links, new drafts, any source that failed.
