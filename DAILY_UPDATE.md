@@ -15,6 +15,16 @@ public and is only READ (clone it for the scripts). **All state lives in Google 
 - The Drive connector cannot replace file content: always upload a new file with `create_file`
   (disableConversionToGoogleType: true) and only after it succeeds `trash_file` the previous copy.
 
+## Netherlands research focus (owner request, 2026-11-29)
+Every run must also do a dedicated search for **Netherlands PhD, EngD and research positions** (research assistant,
+junior researcher, research engineer, research internships at labs/institutes) and keep the sheet
+`NL Research (PhD-EngD)` complete. Use row `type` values `PhD (funded)`, `EngD (2-yr, salaried)` or `Research position`
+(country `Netherlands`) so they appear there. Sources: web search on academictransfer.com, werkenbij.uva.nl,
+careers.tudelft.nl, jobs.tue.nl, utwente.nl, universiteitleiden.nl, uu.nl, ru.nl, rug.nl, vu.nl, maastrichtuniversity.nl,
+JADS, 4TU EngD, CWI, TNO, ARCNL, NKI and UMCs; plus JobDataLake (`q` = "research assistant", "junior researcher",
+"research engineer", "research intern"; leave seniority empty, because PhD listings have none). Mark rows whose deadline has passed as `CLOSED?`.
+Put Netherlands research finds first in the summary, with their deadlines.
+
 ## Steps
 1. Clone `https://github.com/saeedzns/Position-finder` (branch `claude/data-science-job-search-deqiqo`) read-only.
    Download the current `tracker_data.json` from the Drive folder into `tracker/tracker_data.json`.

@@ -14,11 +14,12 @@ W   = [8,22,26,46,20,12,20,14,60,45,18,12,16]
 hf=PatternFill("solid",fgColor="1F3A5F"); hfont=Font(bold=True,color="FFFFFF")
 pf={"A":PatternFill("solid",fgColor="C6EFCE"),"B":PatternFill("solid",fgColor="FFF2CC"),"C":PatternFill("solid",fgColor="F2F2F2")}
 thin=Side(style="thin",color="D9D9D9"); bd=Border(top=thin,bottom=thin,left=thin,right=thin)
-typeorder={"Entry-level job":0,"Graduate programme":0,"Internship":1,"Traineeship / 1-2 yr programme":2,"Research programme (2-yr EngD)":2,"Traineeship (1 yr)":2,"Traineeship (5 months)":2,"Traineeship":2,"Research fellowship / PhD":3,"PhD (funded)":3,"PhD programme":3}
-def sheet(wb,title,rows):
+typeorder={"Research position":1,"EngD (2-yr, salaried)":2,"Entry-level job":0,"Graduate programme":0,"Internship":1,"Traineeship / 1-2 yr programme":2,"Research programme (2-yr EngD)":2,"Traineeship (1 yr)":2,"Traineeship (5 months)":2,"Traineeship":2,"Research fellowship / PhD":3,"PhD (funded)":3,"PhD programme":3}
+def sheet(wb,title,rows,order=None):
     ws=wb.create_sheet(title[:31]); ws.append(HDR)
     for c in ws[1]: c.fill=hf; c.font=hfont; c.alignment=Alignment(vertical="center",wrap_text=True)
-    rows=sorted(rows,key=lambda r:(typeorder.get(r["type"],9),r["priority"],r["org"]))
+    to=order or typeorder
+    rows=sorted(rows,key=lambda r:(to.get(r["type"],9),r["priority"],r["org"]))
     for r in rows:
         ws.append([r[k] if k!="url" else "Open link" for k in KEYS])
         i=ws.max_row; c=ws.cell(i,8); c.hyperlink=r["url"]; c.font=Font(color="0563C1",underline="single")
@@ -40,10 +41,17 @@ for c in s[6]: c.fill=hf; c.font=hfont
 for name in order:
     rows=[r for r in R if r["country"]==name]
     s.append([name,len(rows),sum(r["priority"]=="A" for r in rows),sum(r["first_seen"]==TODAY for r in rows)])
+_nl=[r for r in R if r["country"]=="Netherlands" and any(k in r["type"].lower() for k in ("phd","engd","research"))]
+s.append(["NL Research (PhD-EngD)",len(_nl),sum(r["priority"]=="A" for r in _nl),sum(r["first_seen"]==TODAY for r in _nl)])
 s.append(["Cold outreach",len(OUT),"",""])
 s.column_dimensions["A"].width=28; 
 for col in "BCD": s.column_dimensions[col].width=12
 for a in ("A2","A3","A4"): s[a].alignment=Alignment(wrap_text=False)
+RESEARCH_KEYS=("phd","engd","research")
+is_nl_research=lambda r: r["country"]=="Netherlands" and any(k in r["type"].lower() for k in RESEARCH_KEYS)
+RORDER={"PhD (funded)":0,"PhD programme":0,"EngD (2-yr, salaried)":1,"Research programme (2-yr EngD)":1,"Research position":2,"Research fellowship / PhD":2}
+nlr=sheet(wb,"NL Research (PhD-EngD)",[r for r in R if is_nl_research(r)],RORDER)
+wb.move_sheet(nlr, offset=-(len(wb.sheetnames)-2))
 for name in order: sheet(wb,name,[r for r in R if r["country"]==name])
 ws=wb.create_sheet("Cold outreach")
 H2=["Type","Name","Organisation","Country","Email","Email verified?","Why this contact","What to ask","Gmail draft","Link"]
