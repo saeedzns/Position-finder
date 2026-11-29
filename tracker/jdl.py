@@ -8,7 +8,7 @@ Each call uses one credit. Usage:
 import json, subprocess, sys, urllib.parse
 
 def search(query, countries, seniority="Entry,Internship", posted_within="7d", per_page=50, page=1):
-    params = dict(query=query, countries=countries, seniority=seniority,
+    params = dict(q=query, countries=countries, seniority=seniority,
                   posted_within=posted_within, per_page=per_page, page=page)
     url = "https://api.jobdatalake.com/v1/jobs?" + urllib.parse.urlencode(params)
     out = subprocess.run(["curl", "-s", "-m", "40", "-H", "X-API-Key: proxy-injected", url],
