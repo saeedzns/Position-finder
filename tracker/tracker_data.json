@@ -3581,6 +3581,105 @@
    "why": "Hiring Computer Vision Engineers (Enschede).",
    "ask": "junior computer vision engineer role",
    "url": "https://careers.xsens.com/o/computer-vision-engineer"
+  },
+  {
+   "kind": "Professor",
+   "name": "Dr. Iris Groen",
+   "org": "University of Amsterdam (VIS Lab)",
+   "country": "Netherlands",
+   "email": "i.i.a.groen@uva.nl",
+   "verified": "Yes - her contact page",
+   "why": "PI of the UvA PhD on NeuroAI for video perception (BrainShorts, NWO Vidi).",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "Professor",
+   "name": "Dr. Dimitris Tzionas",
+   "org": "University of Amsterdam (3D Computer Vision)",
+   "country": "Netherlands",
+   "email": "d.tzionas@uva.nl",
+   "verified": "Yes - his homepage (read his student instructions first)",
+   "why": "Human interaction and 3D vision at UvA; listed PhD on reconstructing interacting people. His homepage has instructions for students: read them before sending.",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "Professor",
+   "name": "Dr. Pascal Mettes",
+   "org": "University of Amsterdam (VIS Lab)",
+   "country": "Netherlands",
+   "email": "p.s.m.mettes@uva.nl",
+   "verified": "Yes - corresponding-author address (IJCV)",
+   "why": "Hyperbolic deep learning for computer vision (UvA VIS Lab); posted CV PhDs before.",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "Researcher (institute)",
+   "name": "Dr. Gertjan Burghouts",
+   "org": "TNO (Intelligent Imaging) / UvA VIS Lab",
+   "country": "Netherlands",
+   "email": "gertjan.burghouts@tno.nl",
+   "verified": "Yes - named on UvA vacancy and TU Delft slides",
+   "why": "TNO deep vision researcher; co-supervisor on UvA foundation-model PhDs (with Snoek).",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "Professor",
+   "name": "Dr. Nergis Tomen",
+   "org": "TU Delft (Computer Vision Lab)",
+   "country": "Netherlands",
+   "email": "n.tomen@tudelft.nl",
+   "verified": "Yes - named on a TU Delft CV Lab vacancy",
+   "why": "Named contact on a recent TU Delft Computer Vision Lab vacancy.",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "EngD programme",
+   "name": "EngD Data Science office",
+   "org": "JADS / TU Eindhoven",
+   "country": "Netherlands",
+   "email": "DPdatascience@tue.nl",
+   "verified": "Yes - JADS EngD programme page",
+   "why": "Programme office of the JADS/TU/e EngD Data Science (2-year paid programme).",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "EngD programme",
+   "name": "EngD office (Twente Graduate School)",
+   "org": "University of Twente",
+   "country": "Netherlands",
+   "email": "engd@utwente.nl",
+   "verified": "Yes - UT Graduate School page",
+   "why": "UT EngD office (Twente Graduate School); general route to all UT EngD vacancies.",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "EngD programme",
+   "name": "Dr. T.H.J. Vaneker",
+   "org": "University of Twente (EngD Robotics)",
+   "country": "Netherlands",
+   "email": "t.h.j.vaneker@utwente.nl",
+   "verified": "Older UT document (2023 or before); may be out of date",
+   "why": "EngD Robotics programme director (from a 2023-or-older UT document; may be out of date).",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
+  },
+  {
+   "kind": "EngD programme",
+   "name": "Dr. L. Ferreira Pires",
+   "org": "University of Twente (EngD Business & IT)",
+   "country": "Netherlands",
+   "email": "l.ferreirapires@utwente.nl",
+   "verified": "Older UT document; may be out of date",
+   "why": "EngD Business & IT programme director (from an older UT document; may be out of date).",
+   "ask": "PhD / research / EngD",
+   "draft": "Gmail draft created 2026-11-29"
   }
  ]
 }
