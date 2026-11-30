@@ -42,7 +42,7 @@ Put Netherlands research finds first in the summary, with their deadlines.
 5. Upload the new `tracker_data.json` and `Saeed_Position_Tracker.xlsx` to the Drive folder, then trash the previous copies.
 6. Cold emails: ALWAYS store first, then draft (owner rule, 2026-11-29).
    a. For each new professor, researcher, EngD/programme contact or company with a **verified** public email (skip anyone already
-      in `outreach`, matched by email), write the full email (same style as `tracker/emails.py`: thesis paragraph, a specific
+      in `outreach`, matched by email), write the full email (same style as `tracker/emails.py`; thesis link exactly http://github.com/saeedzns/Ego4d-LiteSTA, written in htmlBody as <a href> with that same visible text; end with only "Best regards,\nSaeed Zohoorian" and no contact lines: thesis paragraph, a specific
       and true reason for this contact, background, the ask, eligibility line for the country, CV attached).
    b. Add it to `outreach` in `tracker/tracker_data.json` with `subject`, `body`, `draft_to`, `date_stored` = today and
       `draft` = `PENDING - not drafted yet`. Rebuild the Excel file and upload `tracker_data.json` + the Excel to Drive (step 5)

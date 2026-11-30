@@ -1,9 +1,10 @@
-SIG = "Kind regards,\nSaeed Zohoorian\nRome, Italy | +39 351 636 4082 | zns1992@gmail.com\nLinkedIn: linkedin.com/in/saeed-zohoorian | GitHub: github.com/saeedzns | Portfolio: saeedzns.github.io"
+SIG = "Best regards,
+Saeed Zohoorian"
 THESIS = ("I recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, "
  "is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a "
  "fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE "
  "backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. "
- "The code is public at github.com/saeedzns/Ego4d-LiteSTA.")
+ "The code is public at http://github.com/saeedzns/Ego4d-LiteSTA.")
 BACK = ("I also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year "
  "as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).")
 ELIG = {
