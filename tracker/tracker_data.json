@@ -3776,6 +3776,38 @@
    "body": "Dear Dr Ferreira Pires,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at http://github.com/saeedzns/Ego4d-LiteSTA.\n\nI am interested in the EngD Business & IT programme, as it fits both my year as a Data Analyst building reporting and BI solutions and my MSc work in machine learning.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nCould you tell me whether there are current or upcoming EngD Business & IT projects involving data science or AI, and how best to apply?\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nBest regards,\nSaeed Zohoorian",
    "draft_to": "l.ferreirapires@utwente.nl",
    "date_stored": "2026-11-29"
+  },
+  {
+   "kind": "Researcher (Saxion)",
+   "name": "Dr. Jeroen Linssen",
+   "org": "Saxion University of Applied Sciences (Ambient Intelligence)",
+   "country": "Netherlands",
+   "email": "",
+   "verified": "No - address not public; Saxion pattern initials.surname@saxion.nl, confirm before sending",
+   "why": "Lector Symbiotic AI, Ambient Intelligence group; author of a practical guide on deep learning for computer vision.",
+   "ask": "Junior researcher / project role",
+   "url": "https://www.saxion.edu/research/research-groups/ambient-intelligence",
+   "subject": "Junior researcher interest - computer vision and AI (MSc Data Science, Sapienza)",
+   "body": "[Address not confirmed: Jeroen Linssen's email was not visible on public pages. Saxion addresses usually follow initials.surname@saxion.nl (e.g. j.t.kollenhof@saxion.nl). Check the Saxion Ambient Intelligence page or LinkedIn, put the address in 'To', and delete this line before sending.]\n\nDear Dr Linssen,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at http://github.com/saeedzns/Ego4d-LiteSTA.\n\nI came across the Ambient Intelligence research group and your work on symbiotic AI and on applied deep learning for computer vision. Practical, explainable vision systems are exactly the direction I would like to take my thesis work in.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI have also been in contact with Saxion's Data Driven Innovation research group, which kindly invited me to an online meeting.\n\nI am writing to ask whether the group has, or expects to have, an opening for a junior researcher, research assistant or project-based role in which I could contribute to computer vision or machine learning projects, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nBest regards,\nSaeed Zohoorian",
+   "draft_to": "(your own address as placeholder)",
+   "date_stored": "2026-11-30",
+   "draft": "Gmail draft created 2026-11-30 (addressed to you; add the confirmed address)"
+  },
+  {
+   "kind": "Researcher (Saxion)",
+   "name": "Roy de Kinkelder",
+   "org": "Saxion University of Applied Sciences (Ambient Intelligence)",
+   "country": "Netherlands",
+   "email": "",
+   "verified": "No - address not public; Saxion pattern initials.surname@saxion.nl, confirm before sending",
+   "why": "Senior researcher / project manager; contact for the 'Focus on Vision' (ML for industrial vision) project.",
+   "ask": "Junior researcher / project role",
+   "url": "https://www.saxion.edu/research/research-groups/ambient-intelligence",
+   "subject": "Interest in vision projects - object detection and efficient inference (MSc Data Science, Sapienza)",
+   "body": "[Address not confirmed: Roy de Kinkelder's email was not visible on public pages. Saxion addresses usually follow initials.surname@saxion.nl (e.g. j.t.kollenhof@saxion.nl). Check the Saxion Ambient Intelligence page or LinkedIn, put the address in 'To', and delete this line before sending.]\n\nDear Mr de Kinkelder,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at http://github.com/saeedzns/Ego4d-LiteSTA.\n\nI read about the Focus on Vision project on machine learning for industrial vision systems in SMEs. Object detection and efficient inference were the core of my thesis, so this kind of applied vision work matches my experience closely.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI have also been in contact with Saxion's Data Driven Innovation research group, which kindly invited me to an online meeting.\n\nI am writing to ask whether there are, or will be, opportunities to contribute to this or related vision projects, for example as a junior researcher or project member, and who would be the right person to contact.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nBest regards,\nSaeed Zohoorian",
+   "draft_to": "(your own address as placeholder)",
+   "date_stored": "2026-11-30",
+   "draft": "Gmail draft created 2026-11-30 (addressed to you; add the confirmed address)"
   }
  ]
 }
