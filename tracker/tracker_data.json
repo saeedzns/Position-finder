@@ -3779,19 +3779,19 @@
   },
   {
    "kind": "Researcher (Saxion)",
-   "name": "Dr. Jeroen Linssen",
+   "name": "Dr. Wouter Teeuw & Dr. Jeroen Linssen",
    "org": "Saxion University of Applied Sciences (Ambient Intelligence)",
    "country": "Netherlands",
-   "email": "",
-   "verified": "No - address not public; Saxion pattern initials.surname@saxion.nl, confirm before sending",
-   "why": "Lector Symbiotic AI, Ambient Intelligence group; author of a practical guide on deep learning for computer vision.",
+   "email": "w.b.teeuw@saxion.nl, j.m.linssen@saxion.nl",
+   "verified": "Provided by you (2026-11-30)",
+   "why": "Lectors of the Ambient Intelligence group (Teeuw: Ambient Intelligence; Linssen: Symbiotic AI, applied deep learning for computer vision).",
    "ask": "Junior researcher / project role",
    "url": "https://www.saxion.edu/research/research-groups/ambient-intelligence",
    "subject": "Junior researcher interest - computer vision and AI (MSc Data Science, Sapienza)",
-   "body": "[Address not confirmed: Jeroen Linssen's email was not visible on public pages. Saxion addresses usually follow initials.surname@saxion.nl (e.g. j.t.kollenhof@saxion.nl). Check the Saxion Ambient Intelligence page or LinkedIn, put the address in 'To', and delete this line before sending.]\n\nDear Dr Linssen,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at http://github.com/saeedzns/Ego4d-LiteSTA.\n\nI came across the Ambient Intelligence research group and your work on symbiotic AI and on applied deep learning for computer vision. Practical, explainable vision systems are exactly the direction I would like to take my thesis work in.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI have also been in contact with Saxion's Data Driven Innovation research group, which kindly invited me to an online meeting.\n\nI am writing to ask whether the group has, or expects to have, an opening for a junior researcher, research assistant or project-based role in which I could contribute to computer vision or machine learning projects, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nBest regards,\nSaeed Zohoorian",
-   "draft_to": "(your own address as placeholder)",
+   "body": "Dear Dr Teeuw and Dr Linssen,\n\nI recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE backbone ablation, and training-free token pruning that reduced latency by 42% (40.7 ms to 23.6 ms) while retaining 99.9% of accuracy. The code is public at http://github.com/saeedzns/Ego4d-LiteSTA.\n\nI came across the Ambient Intelligence research group and its work on sensing, data science and machine learning, explainable AI and applied computer vision. Practical, explainable vision and AI systems are exactly the direction I would like to take my thesis work in.\n\nI also hold a BSc in Statistics, completed an independent Bayesian ordinal-regression project (JAGS/brms), and worked for one year as a Data Analyst at Allianz Trade in Rome (Python, SQL, Power BI, reporting automation).\n\nI have also been in contact with Saxion's Data Driven Innovation research group, which kindly invited me to an online meeting.\n\nI am writing to ask whether the group has, or expects to have, an opening for a junior researcher, research assistant or project-based role in which I could contribute to computer vision or machine learning projects, and how best to apply.\n\nI currently live in Rome with an Italian residence permit, and as a Sapienza graduate I am eligible for the Dutch orientation-year (zoekjaar) residence permit.\n\nI have attached my CV. Thank you for your time; any guidance would be much appreciated.\n\nBest regards,\nSaeed Zohoorian",
+   "draft_to": "w.b.teeuw@saxion.nl, j.m.linssen@saxion.nl",
    "date_stored": "2026-11-30",
-   "draft": "Gmail draft created 2026-11-30 (addressed to you; add the confirmed address)"
+   "draft": "Gmail draft created 2026-11-30 (to both lectors)"
   },
   {
    "kind": "Researcher (Saxion)",
