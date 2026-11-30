@@ -1,5 +1,4 @@
-SIG = "Best regards,
-Saeed Zohoorian"
+SIG = "Best regards,\nSaeed Zohoorian"
 THESIS = ("I recently completed my MSc in Data Science at Sapienza University of Rome (January 2026). My thesis, Ego4D-LiteSTA, "
  "is a lightweight, reproducible pipeline for short-term object interaction anticipation in egocentric video (Ego4D-STA). It uses a "
  "fine-tuned YOLOv8 candidate-proposal stage (67.8% Recall@6), a transformer fusion head with a controlled ResNet18 vs. VideoMAE "
