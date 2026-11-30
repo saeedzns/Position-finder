@@ -5,13 +5,14 @@ The scheduled task cannot push to GitHub (it has no write access to this repo). 
 public and is only READ (clone it for the scripts). **All state lives in Google Drive.** Do not commit or push.
 
 ## Sources of truth
+- CV to attach to every cold email: the owner's own CV (uploaded 2026-11-30), `cv/Saeed_Zohoorian_CV.pdf` in the repo = Drive id `1u2ump08ZS2tfenW76mF8luH2pTGBNNmr`. Never generate or attach another CV.
 - Candidate facts: Google Drive `Saeed_Job_Search/Career_Files/MASTER_CV.md` (never invent skills, language levels or work authorisation).
 - User-stated (2026-11-26, in chat): holds an Italian residence permit that allows work; eligible for the Dutch orientation-year (zoekjaar) permit as a Sapienza graduate.
 - Priorities: countries Netherlands > Poland > Italy > others (Germany, Belgium, "Other Europe", ...). Types: entry-level jobs > internships > 1-2 year research programmes / traineeships > fully funded PhDs.
 - Drive folder `Saeed_Job_Search/Position_Tracker` (id `17thzyhWGQX1EOT_dUNOA6lVm7jYzugbn`) holds:
   - `tracker_data.json`: THE tracker data (`rows`, `outreach`). Find the current copy by searching the folder for this title.
   - `Saeed_Position_Tracker.xlsx`: built from it.
-  - `Saeed_Zohoorian_CV.pdf` (id `1pkVOWr_tPm0IHBfJ1nFKqbTCKelPTBJe`; also `cv/Saeed_Zohoorian_CV.pdf` in the repo).
+  - `Saeed_Zohoorian_CV.pdf` (id `1u2ump08ZS2tfenW76mF8luH2pTGBNNmr`; also `cv/Saeed_Zohoorian_CV.pdf` in the repo).
 - The Drive connector cannot replace file content: always upload a new file with `create_file`
   (disableConversionToGoogleType: true) and only after it succeeds `trash_file` the previous copy.
 
